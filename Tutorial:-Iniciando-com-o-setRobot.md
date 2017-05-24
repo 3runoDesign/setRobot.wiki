@@ -21,7 +21,7 @@ you will be asked for them local server url, just replace the default value if y
 ```
 yarn
 ```
-4. Login into your wordpress installation and get into themes sections, you will see setRobot at the list, enable it
+4. Login into your wordpress installation and get into themes sections, you will see setRobot at the list, just enable it
 
 ### What we will be building
 
