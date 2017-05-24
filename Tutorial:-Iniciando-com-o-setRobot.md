@@ -25,4 +25,4 @@ yarn
 
 ### What we will be building
 
-At this tutorial we will be migrating a html into wordpress using setRobot, so get your hot chocolate or juice and let's go together.
+At this tutorial we will be migrating a html theme into a wordpress theme using setRobot, so get your hot chocolate or juice and let's go together.
