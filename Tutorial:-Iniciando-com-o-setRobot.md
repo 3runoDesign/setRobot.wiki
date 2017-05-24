@@ -1,5 +1,4 @@
-## Tutorial: Iniciando com o setRobot
-
+## Introdução
 Neste tutorial utilizaremos o [vagrant](https://www.vagrantup.com/) e a [scotch box](https://box.scotch.io/) via [WP Distillery](https://github.com/flurinduerst/WPDistillery).
 
 Então vamos aos requisitos...
