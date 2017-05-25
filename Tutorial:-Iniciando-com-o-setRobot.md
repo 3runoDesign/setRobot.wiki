@@ -1,5 +1,5 @@
 ## Introduction
-In this tutorial we will use [vagrant] (https://www.vagrantup.com/) and [scotch box] (https://box.scotch.io/) via [WP Distillery] (https://github.com/Flurinduerst/WPDistillery), the goal is to introduce you into setRobot so you can create your own projects with it, read on and see how easy it is.
+In this tutorial we will use [vagrant](https://www.vagrantup.com/) and [scotch box](https://box.scotch.io/) via [WP Distillery](https://github.com/Flurinduerst/WPDistillery), the goal is to introduce you into setRobot so you can create your own projects with it, read on and see how easy it is.
 
 So let's get into the requirements...
 
@@ -29,3 +29,4 @@ At this tutorial we will be migrating a html theme into a wordpress theme using 
 
 ### Understanding the folder structure
 
+Coming soon
