@@ -12,7 +12,7 @@ Note: Just to save time and so, we are using scotch box and WP Distillery, but y
 
 ### First Steps
 
-1. With vagrant and WPDistillery setup, cd into your wordpress installation themes folder (for this example: "public/wp-content/themes") and run this command to create a new setRobot project, remember to replace "your-theme-name" with your theme's name
+1. With vagrant and WPDistillery setup, cd into your wordpress installation themes folder (for this example: "public/wp-content/themes") and run this command to create a new setRobot project, remember to replace "your-theme-name" with your themer's name
 ```
 composer create-project 3runodesign/setrobot your-theme-name dev-master
 ```
