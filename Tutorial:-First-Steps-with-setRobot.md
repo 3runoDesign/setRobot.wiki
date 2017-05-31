@@ -17,9 +17,9 @@ Note: Just to save time and so, we are using scotch box and WP Distillery, but y
 composer create-project 3runodesign/setrobot your-theme-name dev-master
 ```
 you will be asked for them local dev server url, just replace the default value if your dev url is different.
-3. On your setRobot project folder, install setRobot node dependencies with this command
+3. On your setRobot project folder, install setRobot node dependencies and bower dependencies with this command
 ```
-yarn
+yarn && bower i
 ```
 4. Login into wordpress and get into the themes sections, you will see setRobot at the list, just enable it
 
