@@ -195,3 +195,5 @@ At this tutorial we will be migrating a html theme into a wordpress theme using 
     |           |-- page-header.blade.php
     |-- vendor
 ```
+
+In order to call setRobot functions you need to call the setRobot namespace ``` App\getImage('')```
