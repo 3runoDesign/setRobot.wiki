@@ -1,4 +1,4 @@
-Welcome to the setRobot's wiki!
+Welcome to setRobot's wiki!
 
 ### Tutorials
 
