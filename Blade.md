@@ -1,4 +1,4 @@
-# Why blade
+## The best from Laravel to WordPress
 
 SetRobot comes with Blade included, Blade is a simple yet powerful templating engine provided by the Laravel Framework. With it you can create much more than simple views, but complex templades counting on components that can be inherited and used in various views without the use of PHP plan.
 
