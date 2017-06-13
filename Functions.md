@@ -1,6 +1,6 @@
 ### Working with setRobot functions
 
-In order to call setRobot functions you need to call the setRobot namespace ```App\````
+In order to call setRobot functions you need to call the setRobot namespace ```App\```
 
 When I need to load a picture into my theme's file
 
