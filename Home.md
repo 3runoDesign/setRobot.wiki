@@ -7,3 +7,4 @@ Bem vindo a wiki do setRobot!
 ### Documentation
 
 * [Working with post types](https://github.com/3runoDesign/setRobot/wiki/Custom-post-types)
+* [Working with functions](https://github.com/3runoDesign/setRobot/wiki/Functions)
