@@ -1,5 +1,11 @@
 ## Using gulp on setRobot
 
+Main tasks:
+```gulp build``` #Compilação normal para produção
+```gulp build --p``` #Compilação minificada para produção
+```gulp build --production``` #Compilação minificada para produção
+```gulp cw``` #Tarefas para durante o desenvolvimento
+
 Available tasks:
 
 * cw
