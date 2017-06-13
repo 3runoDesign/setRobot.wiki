@@ -2,7 +2,10 @@
 
 In order to call setRobot functions you need to call the setRobot namespace ```App\```
 
-When I need to load a picture into my theme's file
+Available functions:
+
+* [getImage([String | image]) (load static images into theme files)](#image)
+* [excerpt (get the post content excerpt)](#excerpt)
 
 With php
 ```
