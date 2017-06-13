@@ -4,8 +4,12 @@ In order to call setRobot functions you need to call the setRobot namespace ```A
 
 Available functions:
 
-* [getImage([String | image]) (load static images into theme files)](#image)
-* [excerpt (get the post content excerpt)](#excerpt)
+* [getImage([String | image])](#image)
+* [excerpt](#excerpt)
+
+# Image
+Loading images into setRobot theme is easy, just pass the picture name and you're ready to go!
+Note: In order to work you need compile your files first, although you will not be allowed to use these images.
 
 With php
 ```
@@ -15,4 +19,17 @@ With php
 With blade (recommended)
 ```
 {{ App\getImage('cute-pig') }}
+```
+
+# Excerpt
+At some point you will need the summarized content of a post, and this is where you use the excerpt function.
+
+With php
+```
+<?php App\excerpt(); ?>
+```
+
+With blade (recommended)
+```
+{{ App\excerpt() }}
 ```
