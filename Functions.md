@@ -5,7 +5,7 @@ In order to call setRobot functions you need to call the setRobot namespace ```A
 Available functions:
 
 * [getImage([String | image])](#image)
-* [excerpt](#excerpt)
+* [excerpt](#Excerpt)
 
 # Image
 Loading images into setRobot theme is easy, just pass the picture name and you're ready to go!
