@@ -5,7 +5,7 @@ Welcome to setRobot's wiki!
 * [Getting started](https://github.com/3runoDesign/setRobot/wiki/Tutorial:-First-Steps-with-setRobot)
 
 ### Documentation
-
+* [Dependencies](https://github.com/3runoDesign/setRobot/wiki/Dependencies)
 * [Code editor](https://github.com/3runoDesign/setRobot/wiki/Code-editor)
 * [Custom post types](https://github.com/3runoDesign/setRobot/wiki/Custom-post-types)
 * [Functions](https://github.com/3runoDesign/setRobot/wiki/Functions)
