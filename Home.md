@@ -8,4 +8,5 @@ Bem vindo a wiki do setRobot!
 
 * [Custom post types](https://github.com/3runoDesign/setRobot/wiki/Custom-post-types)
 * [Functions](https://github.com/3runoDesign/setRobot/wiki/Functions)
+ - [d](#dd)
 * [Blade](https://github.com/3runoDesign/setRobot/wiki/Blade)
