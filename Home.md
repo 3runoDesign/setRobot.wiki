@@ -9,6 +9,6 @@ Welcome to setRobot's wiki!
 * [Code editor](https://github.com/3runoDesign/setRobot/wiki/Code-editor)
 * [Custom post types](https://github.com/3runoDesign/setRobot/wiki/Custom-post-types)
 * [Functions](https://github.com/3runoDesign/setRobot/wiki/Functions)
+* [Fonts](https://github.com/3runoDesign/setRobot/wiki/Fonts)
 * [Blade](https://github.com/3runoDesign/setRobot/wiki/Blade)
 * [Gulp](https://github.com/3runoDesign/setRobot/wiki/Gulp)
-* [Fonts](https://github.com/3runoDesign/setRobot/wiki/Fonts)
