@@ -27,4 +27,4 @@ yarn && bower i
 
 At this tutorial we will be migrating a html theme into a wordpress theme using setRobot, so get your hot chocolate or juice and let's go together.
 
-In order to call setRobot functions you need to call the setRobot namespace ``` App\getImage('setrobot-function-name')```
+### Soon...
