@@ -11,4 +11,5 @@ Welcome to setRobot's wiki!
 * [Functions](https://github.com/3runoDesign/setRobot/wiki/Functions)
 * [Fonts](https://github.com/3runoDesign/setRobot/wiki/Fonts)
 * [Blade](https://github.com/3runoDesign/setRobot/wiki/Blade)
+* [BrowserSync](https://github.com/3runoDesign/setRobot/wiki/BrowserSync)
 * [Gulp](https://github.com/3runoDesign/setRobot/wiki/Gulp)
