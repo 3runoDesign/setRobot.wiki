@@ -5,7 +5,7 @@ In order to call setRobot functions you need to call the setRobot namespace ```A
 Available functions:
 
 * [getImage([String | image])](#image)
-* [excerpt](#excerpt)
+* [excerpt]([String | excerpt], [int | limit])
 
 # Image
 Loading images into setRobot theme is easy, just pass the picture name and you're ready to go!
@@ -26,10 +26,10 @@ At some point you will need the summarized content of a post, and this is where 
 
 With php
 ```
-<?php App\excerpt(); ?>
+<?php App\excerpt('excerpt', [ int | limit ]); ?>
 ```
 
 With blade (recommended)
 ```
-{{ App\excerpt() }}
+{{ App\excerpt('excerpt', [ int | limit ]) }}
 ```
