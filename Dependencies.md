@@ -10,7 +10,7 @@ Make sure all dependencies have been installed before moving on:
 *   [Composer](https://getcomposer.org/download/)
 *   [Node.js](http://nodejs.org/) >= 6.9.x
 *   [Bower](https://bower.io/#install-bower)
-*   [Gulp])(http://gulpjs.com/)
+*   [Gulp](http://gulpjs.com)
 *   [Yarn](https://yarnpkg.com/en/docs/install)
 
 # Through packagist (recommended)
