@@ -12,19 +12,17 @@ Note: Just to save time and so, we are using scotch box and WP Distillery, but y
 
 ### First Steps
 
-1. With vagrant and WPDistillery setup, cd into your wordpress installation themes folder (for this example: "public/wp-content/themes") and run this command to create a new setRobot project, remember to replace "your-theme-name" with your theme's name
-```
-composer create-project 3runodesign/setrobot your-theme-name dev-master
-```
-you will be asked for them local dev server url, just replace the default value if your dev url is different.
-3. On your setRobot project folder, install setRobot node dependencies and bower dependencies with this command
-```
-yarn && bower i
-```
-4. Login into wordpress and get into the themes sections, you will see setRobot at the list, just enable it
+1.  With vagrant and WPDistillery setup, cd into your wordpress installation themes folder (for this example: "public/wp-content/themes") and run this command to create a new setRobot project, remember to replace "your-theme-name" with your theme's name
+    ```
+    composer create-project 3runodesign/setrobot your-theme-name dev-master
+    ```
+    You will be prompted for some information such as **Theme Name**, **Theme URI**, **Description**, **Version**, **Author**, **Author URI** and **URL** you use to access the WP project.
+
+
+1.  Login into wordpress and get into the themes sections, you will see setRobot at the list, just enable it
 
 ### What we will be building
 
 At this tutorial we will be migrating a html theme into a wordpress theme using setRobot, so get your hot chocolate or juice and let's go together.
-
+    
 ### Soon...
