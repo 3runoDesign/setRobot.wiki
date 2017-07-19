@@ -4,8 +4,8 @@ In order to call setRobot functions you need to call the setRobot namespace ```A
 
 Available functions:
 
-* [getImage([String | image])](#image)
-* [excerpt]([String | excerpt], [int | limit])
+* [`getImage([String | image])`](#image)
+* [`excerpt([String(excerpt or title)], [ini(limit)])`](#excerpt)
 
 # Image
 Loading images into setRobot theme is easy, just pass the picture name and you're ready to go!
@@ -13,12 +13,12 @@ Note: In order to work you need compile your files first, although you will not 
 
 With php
 ```
-<?php App\getImage('cute-pig') ?>
+<?php echo App\getImage('cute-pig.png'); ?>
 ```
 
 With blade (recommended)
 ```
-{{ App\getImage('cute-pig') }}
+{{ App\getImage('cute-pig.png') }}
 ```
 
 # Excerpt
