@@ -25,4 +25,4 @@ Note: Just to save time and so, we are using scotch box and WP Distillery, but y
 
 At this tutorial we will be migrating a html theme into a wordpress theme using setRobot, so get your hot chocolate or juice and let's go together.
     
-### Soon...
+[TODO:]
