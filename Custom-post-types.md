@@ -46,3 +46,5 @@ $example = new PostType(array(
 
 $example->flush();
 ```
+
+Remember to popular this post type with the details of your post type, on the contrary will not appear anything on the dashboard 😆 
