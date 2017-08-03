@@ -2,7 +2,7 @@
 
 <img align="right" height="300" src="https://i.imgur.com/JZL6hDK.png">
 
-setRobot comes with a font-loading script, as most sites share similar fonts and from the same location, we have decided to choose google fonts as setRobot primary font loading resource.
+setRobot comes with a font-loading script, Allowing you to use any font from google fonts website.
 
 # Tutorial
 
