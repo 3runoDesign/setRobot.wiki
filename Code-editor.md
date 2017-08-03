@@ -4,7 +4,7 @@
 
 setRobot comes with EditorConfig, EditorConfig helps developers maintain consistent coding styles between different editors.
 
-# Choose your code editor
+# Choose a editor
 
 * [Atom](#atom)
 * [Sublime Text](#sublime)
