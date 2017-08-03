@@ -1,6 +1,6 @@
 # Google fonts
 
-<img align="right" height="300" src="https://i.imgur.com/JZL6hDK.png">
+<img align="right" height="170" src="https://i.imgur.com/JZL6hDK.png">
 
 setRobot comes with a font-loading script, Allowing you to use any font from google fonts website.
 
