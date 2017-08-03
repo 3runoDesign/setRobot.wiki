@@ -4,4 +4,4 @@ To add a custom post_type to setRobot, you need to create a file in the `post_ty
 
 Note: Remember to use ```cpt-post-type-name```
 
-> Remembering that setRobot uses the class [PostTypes](https://github.com/jjgrainger/PostTypes) to facilitate the creation of CPT's.
+> setRobot uses the class [PostTypes](https://github.com/jjgrainger/PostTypes) to facilitate the creation of CPT's.
