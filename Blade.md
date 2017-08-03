@@ -1,8 +1,8 @@
-## Blade
-
-SetRobot comes with Blade included, Blade is a simple yet powerful templating engine provided by the Laravel Framework. With it you can create much more than simple views, but complex templates counting on components that can be inherited and used in various views without the use of PHP plan.
+# Blade
 
 <img align="right" height="300" src="http://blog.legacyteam.info/wp-content/uploads/2014/10/laravel-logo-white.png">
+
+SetRobot comes with Blade included, Blade is a simple yet powerful templating engine provided by the Laravel Framework. With it you can create much more than simple views, but complex templates counting on components that can be inherited and used in various views without the use of PHP plan.
 
 The best from Laravel to WordPress!
 
