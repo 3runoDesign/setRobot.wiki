@@ -10,6 +10,6 @@ setRobot comes with EditorConfig, EditorConfig helps developers maintain consist
 * [Sublime Text](#sublime)
 
 # Atom
-see [Documentation](http://editorconfig.org/)
+[Guide](http://editorconfig.org/)
 # Sublime
-see [Documentation](http://editorconfig.org/)
+[Guide](http://editorconfig.org/)
