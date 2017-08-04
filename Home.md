@@ -1,6 +1,6 @@
 # Wiki
 
-SetRobot is like the coaster of that picture
+SetRobot is like the coaster of that picture!
 
 <img align="right" height="300" src="https://www.liquidlight.co.uk/fileadmin/_processed_/csm_svg-sprite-v2_f27d9e0e1d.png">
 
