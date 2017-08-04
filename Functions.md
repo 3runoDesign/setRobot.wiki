@@ -7,9 +7,11 @@ Available functions:
 * [`getImage([String | image])`](#image)
 * [`excerpt([String(excerpt or title)], [ini(limit)])`](#excerpt)
 
-# Image
+# Working with images
 Loading images into setRobot theme is easy, just pass the picture name and you're ready to go!
 Note: In order to work you need compile your files first, although you will not be allowed to use these images.
+
+## Loading into common files
 
 With php
 ```
@@ -19,6 +21,12 @@ With php
 With blade (recommended)
 ```
 {{ App\getImage('cute-pig.png') }}
+```
+
+## Loading into css files
+
+```
+background-image: image-url("example.png");
 ```
 
 # Excerpt
