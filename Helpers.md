@@ -1,8 +1,8 @@
-# Working with setRobot functions
+# Working with setRobot helpers
 
-In order to call setRobot functions you need to call the setRobot namespace ```App\```
+In order to call setRobot helpers you need to call the setRobot namespace ```App\```
 
-Available functions:
+Available helpers:
 
 * [`getImage([String | image])`](#image)
 * [`excerpt([String(excerpt or title)], [ini(limit)])`](#excerpt)
