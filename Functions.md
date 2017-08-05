@@ -26,7 +26,7 @@ With blade (recommended)
 ## Loading into css files
 
 ```
-background-image: image-url("example.png");
+background-image: image-url('');
 ```
 
 # Excerpt
