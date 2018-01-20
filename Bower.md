@@ -19,14 +19,3 @@ bower install weli --save
 ```
 bower uninstall package-name --save
 ```
-
-## Remove all default setRobot packages
-To remove all packages that come with setRobot, open a terminal and run the following command
-```
-bower uninstall slick-carousel jquery-meiomask --save
-```
-## Remove setRobot scss packages
-Will not use bourbon and some other tools that comes with setRobot? No problem, just run the following command
-```
-bower uninstall family.scss bourbon bootstrap-sass-grid
-```
