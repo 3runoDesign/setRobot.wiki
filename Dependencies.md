@@ -25,6 +25,4 @@ If you prefer to download manually, you will need to run the commands:
 
 ```
 $ composer install
-$ yarn
-$ bower install
 ```
